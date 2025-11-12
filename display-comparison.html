@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Display Property Demo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    .demo-box {
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px;
+      margin: 5px;
+      border-radius: 4px;
+      text-align: center;
+    }
+
+    /* Basic display examples */
+    .block .demo-box {
+      display: block;
+      width: 80%;
+      margin: 5px auto;
+    }
+
+    .inline .demo-box {
+      display: inline;
+      width: auto;
+    }
+
+    .inline-block .demo-box {
+      display: inline-block;
+      width: 150px;
+    }
+
+    /* Flex container */
+    .flex {
+      display: flex;
+      justify-content: space-around;
+      background: #e3f2fd;
+      padding: 15px;
+      border: 2px dashed #2196F3;
+    }
+
+    /* Grid container */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: #fff3e0;
+      padding: 15px;
+      border: 2px dashed #ff9800;
+    }
+
+    /* Hidden example */
+    .none .demo-box {
+      display: none;
+    }
+
+    .caption {
+      margin-top: 10px;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+    <h4  style="text-align: left;">Navigation Menu</h4>
+        <section class="inline-block" >
+            <div class="demo-box"><a href="\">Home</a></div>
+            <div class="demo-box"><a href="aboutus.html">About US</a></div>
+            <div class="demo-box"><a href="inserttext.html">Text-Elements</a></div>
+            <div class="demo-box"><a href="animationusingcss.html">CSS-Animation</a></div>
+            <div class="demo-box"><a href="bootstrapcss.html">Bootstrap-Styles</a></div>
+        </section>
+        
+		<ul style="text-align: left;">
+            <li><a href="\">Home</a></li>
+			<li><a href="contactus.html">Contact Us</a></li>
+			<li><a href="inserttext.html">Insert Text Elements</a></li>
+			<li><a href="aboutus.html">About US</a></li>
+			<li><a href="stylesheetpage.html">Style Sheet Page</a></li>
+			<li><a href="animationusingcss.html">Animation Using  CSS</a></li>
+			<li><a href="bootstrapcss.html">Style Using  Bootstrap</a></li>
+		</ul>
+  <h2>🎨 CSS <code>display</code> Property Demonstration</h2>
+
+  <!-- BLOCK -->
+  <section class="block">
+    <h3>display: block;</h3>
+    <div class="demo-box">Box 1</div>
+    <div class="demo-box">Box 2</div>
+    <div class="demo-box">Box 3</div>
+    <div class="caption">Each box starts on a new line (full width).</div>
+  </section>
+
+  <!-- INLINE -->
+  <section class="inline">
+    <h3>display: inline;</h3>
+    <div class="demo-box">Box 1</div>
+    <div class="demo-box">Box 2</div>
+    <div class="demo-box">Box 3</div>
+    <div class="caption">Boxes appear inline like text — can’t set width/height.</div>
+  </section>
+
+  <!-- INLINE-BLOCK -->
+  <section class="inline-block">
+    <h3>display: inline-block;</h3>
+    <div class="demo-box">Box 1</div>
+    <div class="demo-box">Box 2</div>
+    <div class="demo-box">Box 3</div>
+    <div class="caption">Inline layout, but width and height are respected.</div>
+  </section>
+
+  <!-- FLEX -->
+  <section>
+    <h3>display: flex;</h3>
+    <div class="flex">
+      <div class="demo-box">1</div>
+      <div class="demo-box">2</div>
+      <div class="demo-box">3</div>
+    </div>
+    <div class="caption">Flexbox: items are laid out in a row, evenly spaced.</div>
+  </section>
+
+  <!-- GRID -->
+  <section>
+    <h3>display: grid;</h3>
+    <div class="grid">
+      <div class="demo-box">1</div>
+      <div class="demo-box">2</div>
+      <div class="demo-box">3</div>
+      <div class="demo-box">4</div>
+      <div class="demo-box">5</div>
+      <div class="demo-box">6</div>
+    </div>
+    <div class="caption">Grid: items are arranged in rows and columns.</div>
+  </section>
+
+  <!-- NONE -->
+  <section class="none">
+    <h3>display: none;</h3>
+    <div class="demo-box">Hidden Box</div>
+    <div class="caption">This box is hidden — it doesn’t take up any space.</div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+ <!-- 🌈 Example: Comparing `background-size` Values -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Background Size Comparison</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      width: 250px;
+      height: 150px;
+      border: 2px solid #333;
+      background-image: url('https://picsum.photos/id/1018/600/400'); /* sample image */
+      background-repeat: no-repeat;
+      background-position: center;
+      color: white;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* Different background-size values */
+    .auto {
+      background-size: auto;
+    }
+    .cover {
+      background-size: cover;
+    }
+    .contain {
+      background-size: contain;
+    }
+  </style>
+</head>
+<body>
+    <h4  style="text-align: left;">Navigation Menu</h4>
+		<ul style="text-align: left;">
+            <li><a href="\">Home</li>
+			<li><a href="contactus.html">Contact Us</a></li>
+			<li><a href="inserttext.html">Insert Text Elements</a></li>
+			<li><a href="aboutus.html">About US</a></li>
+			<li><a href="stylesheetpage.html">Style Sheet Page</a></li>
+			<li><a href="animationusingcss.html">Animation Using  CSS</a></li>
+			<li><a href="bootstrapcss.html">Style Using  Bootstrap</a></li>
+		</ul>
+  <h2>🎨 CSS <code>background-size</code> Comparison</h2>
+
+  <div class="container">
+    <div class="box auto">auto</div>
+    <div class="box cover">cover</div>
+    <div class="box contain">contain</div>
+  </div>
+
+  <p style="margin-top: 25px; color: #555;">
+    <strong>auto:</strong> Original image size<br>
+    <strong>cover:</strong> Fills the box (may crop)<br>
+    <strong>contain:</strong> Fits completely (may leave space)
+  </p>
+
+</body>
+</html>

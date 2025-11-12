@@ -1,0 +1,271 @@
+<DOCTYPE! html>
+<html>
+	<head>
+		<title>My First Website</title>
+			<meta charset="UTF-8">
+			<meta lang="en=us">
+	 	    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     	  	<meta name="description" content="A sample HTML document demonstrating Text Elements.">
+ 	      	<meta name="author" content="Venkatesh Narayana">
+		<script></script>
+		<style>
+			body { font-family: Arial, sans-serif; 
+				   background-image: url('logo1.jpg');
+				   background-repeat: no-repeat;
+	 			   background-size: 100% 100%;
+				   background-attachment:scroll;"}
+			th, td {
+					border: 1px solid #333;
+					padding: 8px 12px;
+					text-align: left;} 
+		</style>
+	</head>
+	 <body >
+		<h4>Navigation Menu</h4>
+		<ul>
+			<li><a href="contactus.html">Contact Us</a></li>
+			<li><a href="inserttext.html">Insert Text Elements</a></li>
+			<li><a href="aboutus.html">About US</a></li>
+			<li><a href="stylesheetpage.html">Style Sheet Page</a></li>
+			<li><a href="animationusingcss.html">Animation Using  CSS</a></li>
+			<li><a href="bootstrapcss.html">Style Using  Bootstrap</a></li>
+            <li><a href="background-size.html">Colors & Background</a></li>
+			<li><a href="display-comparison.html">Display values affect layout</a></li>
+			<li><a href="HTML-Tables.html">Display Tables and Lists</a></li>
+			<li><a href="HTML-DivVsSpan.html">Using Div and Span</a></li>
+			<li><a href="HTML-formcontrols.html">HTML Forms</a></li>
+			<li><a href="HTML-formcontrols-css.html">HTML Forms (Using CSS)</a></li>
+			<li><a href="form1.html">HTML Forms (Responsive Thankyou page)</a></li>
+			<li><a href="styledemo.html">Demo Style Page</a></li>
+			
+		</ul>
+		<img src="hero-bg.jpg" width="100%">
+
+		<h3>HTML Table Tags</h3>
+		 <!-- <table border="1" cellpadding="10" cellspacing="5" bgcolor="#e6f2ff" width="60%" align="center"> -->
+		 <table style="border-collapse:collapse;border: 2px dashed blue;border-radius: 10px;border-color: #3366cc;
+		 			   width: 80%; margin: 20px auto; background-color: #e6f2ff;">
+			<tr >
+					<th style="border: 2px dashed blue;border-radius: 10px">Tag</th>
+					<th style="border: 2px dashed blue;border-radius: 10px">Description</th>
+					<th style="border: 2px dashed blue;border-radius: 10px">Comments</th>
+			</tr>
+			<tr>
+					<td style="border: 2px dashed blue;"> < table ></td>
+					<td>Defines a table</td>
+					<td></td>
+			</tr>
+			<tr style="border: 2px dashed blue;">
+					<td>< th ></td>
+					<td>Defines a header cell in a table</td>
+					<td>Table Headers : Sometimes you want your cells to be table header cells. 
+						In those cases use the < th > tag instead of the < td > tag.
+						th stands for table header. By default, the text in < th > elements 
+						are bold and centered, but you can change that with CSS.</td>
+			</tr>
+			<tr>
+					<td>< tr ></td>
+					<td>Defines a row in a table</td>
+					<td>tr stands for table row. You can have as many rows as you like in a table; 
+						just make sure that the number of cells are the same in each row.</td>
+			</tr>
+			<tr style="border: 2px dashed blue;">
+					<td>< td ></td>
+					<td>Defines a cell in a table</td>
+					<td>Table Cells : Each table cell is defined by a < td > and a < /td > tag. td stands for table data.
+						Everything between < td > and < /td > is the content of a table cell.</td>
+			</tr>
+			<tr>
+					<td>< caption ></td>
+					<td>Defines a table caption</td>
+					<td>Note: A table cell can contain all sorts of HTML elements: 
+						text, images, lists, links, other tables, etc.</td>
+			</tr>
+			<tr style="border: 2px dashed blue;">
+					<td>< thead ></td>
+					<td>Groups the header content in a table</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>< tbody ></td>
+					<td>Groups the body content in a table</td>
+					<td></td>
+			</tr>
+			<tr style="border: 2px dashed blue;">
+					<td>< tfoot ></td>
+					<td>Groups the footer content in a table</td>
+					<td></td>
+			</tr>
+      </table>
+	  <h3>HTML List Tags</h3>
+	  <h4>Using Ordered list vs UnOrdered List</h4>
+	  <h3>🧩 1. Ordered List (`< ol >`)</h3>
+	  <p>An <strong>ordered list</strong> displays items in a <i>specific sequence</i>, 
+			typically with numbers or letters.</p>
+	  <p><b>🔹Basic Syntax</b></p>
+	  <ol>
+		<li>HTML</li>
+		<li>CSS</li>
+		<li>JavaScript</li>
+	  </ol>
+		
+		<pre><b>Output:</b>
+			1. HTML
+			2. CSS
+			3. JavaScript
+		</pre>
+		<h3>🔧 Controlling Ordered Lists</h3>
+	
+
+		</pre>
+		<table  border= "1">
+			<thead>
+				<tr>
+					<th colspan="3">You can control how the list is numbered using the <strong>type,start & reversed</strong> attributes.</th>
+				</tr>
+			</thead>
+			<thead>
+				<tr>
+					<th>Attribute</th>
+					<th>Description</th>
+					<th>Example</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+						<td>type</td>
+						<td>Changes the numbering style</td>
+						<td>< ol type="A"> → A, B, C <br>
+								< ol type="a" > → a, b, c<br>
+								< ol type="I"> → I, II, III<br>>
+								< ol type="i"> → i, ii, iii<br>>
+						</td>
+				</tr>
+				<tr>
+						<td>start</td>
+						<td>Sets the starting number/letter	</td>
+						<td>< ol start="5"> → 5, 6, 7</td>
+				</tr>
+				<tr>
+						<td>reversed</td>
+						<td>Reverses the numbering order</td>
+						<td>< ol reversed> → 3, 2, 1 </td>
+				</tr>
+			</tbody>        
+		</table>
+		<h3>Unordered List (< ul >)</h3>
+		<p>An unordered list displays items with bullets (no specific order).</p>	
+		<h3>🔹 Basic Syntax</h3>	
+		<p>	< ul ><br>
+				< li >Pen< /li ><br>
+				< li >Pencil< /li ><br>
+				< li >Eraser< /li ><br>
+			< /ul ><br>
+		</p>
+		<p>Output:
+		<ul>
+			<li>Pen</li>
+			<li>Pencil</li>
+			<li>Eraser</li>
+		</ul>
+		</p>
+
+		<p>🔧 Controlling Unordered Lists</p>
+		<p>You can change the bullet style with the type attribute (deprecated in HTML5, but still works) 
+			or better — with CSS.
+			<table  border= "1">
+				<thead>
+					<tr>
+						<th>Method</th>
+						<th>Description</th>
+						<th>Example</th>
+				</tr>
+				</thead>
+				<tbody>
+					<tr>
+							<td>type="disc"	</td>
+							<td>● (default bullet)	</td>
+							<td>< ul type="disc" ></td>
+					</tr>
+					<tr>
+							<td>type="circle"	</td>
+							<td>○	</td>
+							<td>< ul type="circle" ></td>
+					</tr>
+					<tr>
+							<td>type="square"</td>
+							<td>	■		</td>
+							<td>< ul type="square" ></td>
+					</tr>
+				</tbody>        
+			</table>
+		</p>
+		<p>Modern way (CSS):</p>
+		<ul style="list-style-type: square;">
+			<li>Red</li>
+			<li>Green</li>
+			<li>Blue</li>
+		</ul>
+		
+		<h3>Span and Div Tags</h3>
+		<h4>Span is inline container for grouping elements for styling</h4>
+		<h4>block container to group elements for styling</h4>	
+		<h1><span style="background-color: tomato;">This is a span Tag</span></h1>
+		
+		<h1><div style="background-color: cyan;">This is a div Tag</div></h1>
+		
+		<h4>Using Span Tag inside a paragraph</h4>
+		<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.<span style="background-color: blueviolet;border-width: 2px;">Quia consequuntur tempore quaerat 
+			asperiores vitae numquam quam ab dolore culpa magni,</span> odit est sapiente error facere distinctio 
+			eveniet corporis sunt cum.</p>
+		<h4>Using Div Tag inside a paragraph </h4>
+		<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora, totam. 
+			<div style="background-color: brown"> deserunt quam recusandae architecto, a cupiditate, 
+			exercitationem inventore, </div>
+			repellat veniam natus in! Ratione molestias eius maiores saepe tenetur! Pariatur!</p>
+		<h1>Explaining Column spanning</h1>
+		<table border="1">
+			<tr>
+				<th rowspan=2>Student Name</th>
+				<th colspan="3">Marks</th>
+			</tr>
+			<tr>
+				<th>Class Test</th>
+				<th>Cycle Test</th>
+				<th>Internal Mark</th>
+			</tr>
+			<tr style="text-align: center;">
+				<td>ASHWIN</td>
+				<td>30</td>
+				<td>32</td>
+				<td>18</td>
+			</tr>
+			<tr style="text-align: right;">
+				<td>JUSTIN</td>
+				<td>28</td>
+				<td>22</td>
+				<td>12</td>
+			</tr>
+			<tr style="text-align: left;">
+				<td>BEEVER</td>
+				<td>38</td>
+				<td>25</td>
+				<td>17</td>
+			</tr>
+		</table>
+		<h1>Explaining Row spanning</h1>
+		<table border="1">
+		<tr>
+			<th rowspan="2">Header Spanning 2 Rows</th>
+			<td>Row 1, Col 2</td>
+			<td>Row 1, Col 3</td>
+		</tr>
+		<tr>
+			<td>Row 2, Col 2</td>
+			<td>Row 2, Col 3</td>
+		</tr>
+		</table>
+
+	</body>
+
+</html>

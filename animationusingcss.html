@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* Style the whole table */
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 30px auto;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    /* Table headers */
+    th {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      border: 1px solid #ddd;
+      font-size: 18px;
+      text-transform: uppercase;
+    }
+
+    /* Table data cells */
+    td {
+      padding: 10px;
+      text-align: left;
+      border: 1px solid #ddd;
+      font-size: 16px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* Alternate row color (zebra stripes) */
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    /* Hover effect for rows */
+    tr:hover td {
+      background-color: #e6ffe6;
+      color: #333;
+    }
+
+    /* Optional: special styling for first column */
+    td:first-child {
+      font-weight: bold;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+    <h4>Navigation Menu</h4>
+		<ul>
+			<li><a href="\">Home</a></li>
+			<li><a href="stylesheetpage.html">Style Sheet Page</a></li>
+		</ul>
+  <h2 style="text-align:center;">Styled Student Table</h2>
+
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Course</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Alice</td>
+      <td>Mathematics</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td>Bob</td>
+      <td>Science</td>
+      <td>B+</td>
+    </tr>
+    <tr>
+      <td>Charlie</td>
+      <td>History</td>
+      <td>A−</td>
+    </tr>
+  </table>
+
+</body>
+</html>

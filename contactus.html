@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <title>CSS Template Example</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+        <!-- /* Reset some default browser styles */ -->
+         {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        <!-- /* Root variables for easy theme customization */ -->
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+            --background-color: #f8f9fa;
+            --text-color: #333;
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        aside {
+        width: 30%;
+        padding-left: 15px;
+        margin-left: 15px;
+        float: right;
+        font-style: italic;
+        background-color: lightgray;
+        }
+
+        <!-- /* Body styles */ -->
+        body {
+            font-family: var(--font-family);
+            color: var(--text-color);
+            background-color: var(--background-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        <!-- /* Container */ -->
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        <!-- /* Header */ -->
+        header {
+            background: var(--primary-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        <!-- /* Navigation */ -->
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #0056b3;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        <!-- /* Main Content */ -->
+        main {
+            margin-top: 20px;
+        }
+
+        <!-- /* Buttons */ -->
+        button, .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            color: white;
+            background-color: var(--primary-color);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover, .btn:hover {
+            background-color: #0056b3;
+        }
+
+        <!-- /* Forms */ -->
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        <!-- /* Footer */ -->
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 15px;
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 5px;
+        }
+
+        <!-- /* Responsive Design */ -->
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 10px 0;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+        </style>
+    </head>
+    <!-- <body> -->
+    <body background-image: url('logo.png');background-repeat: no-repeat;background-size: 100% 100%;background-attachment: fixed;">
+        <header>
+            <h1>Site Title</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <p>My family and I visited The Epcot center this summer. The weather was nice, and Epcot was amazing! I had a great summer together with my family!</p>
+
+        <aside>
+        <h4>Epcot Center</h4>
+        <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+        
+        </aside>
+        <table  border= "1">
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Contact</th>
+                    <th>Country</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr>
+                        <td>Alfreds Futterkiste</td>
+                        <td>Maria Anders</td>
+                        <td>Germany</td>
+                </tr>
+                <tr>
+                        <td>Centro comercial Moctezuma</td>
+                        <td>Francisco Chang</td>
+                        <td>Mexico</td>
+                </tr>
+            </tbody>        
+        </table>
+
+        
+        <!-- <figure>
+            <img src="my-profile-img.jpg" alt="my profile picture" style="width:100%">
+            <figcaption>Fig.1 - Designer and Author, Italy.</figcaption>
+        </figure> -->
+        <footer>
+            <p>Author: Venkatesh Narayana</p>
+            <p><a href="mailto:venkateshn@abc.com">venkateshn@abc.com</a></p>
+        </footer>        
+    </body>
+</html>

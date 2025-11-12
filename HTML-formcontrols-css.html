@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Registration Form</title>
+
+  <!-- ✅ Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .form-container {
+      max-width: 600px;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin: 50px auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0d6efd;
+      margin-bottom: 25px;
+    }
+  </style>
+</head>
+<body>
+  <h4>Navigation Menu</h4>
+    <ul>
+        <li><a href="\">Home</a></li>
+        <li><a href="HTML-Tables.html">Tables and Lists</a></li>
+        <li><a href="bootstrapcss.html">Dashboard using Bootstrap</a></li>
+        <li><a href="HTML-formcontrols.html">Forms-Without Bootstrap</a></li>
+    </ul>
+  <!-- ✅ Form Container -->
+  <div class="form-container">
+    <h2>Registration Form</h2>
+
+    <form>
+      <!-- Name -->
+      <div class="mb-3">
+        <label for="name" class="form-label">Full Name</label>
+        <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" name="password" class="form-control" placeholder="Enter a secure password" required>
+      </div>
+
+      <!-- Gender (Radio Buttons) -->
+      <div class="mb-3">
+        <label class="form-label d-block">Gender</label>
+        <div class="form-check form-check-inline">
+          <input type="radio" id="male" name="gender" value="male" class="form-check-input">
+          <label for="male" class="form-check-label">Male</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input type="radio" id="female" name="gender" value="female" class="form-check-input">
+          <label for="female" class="form-check-label">Female</label>
+        </div>
+      </div>
+
+      <!-- Hobbies (Checkboxes) -->
+      <div class="mb-3">
+        <label class="form-label d-block">Hobbies</label>
+        <div class="form-check">
+          <input type="checkbox" id="reading" name="hobby" value="reading" class="form-check-input">
+          <label for="reading" class="form-check-label">Reading</label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="sports" name="hobby" value="sports" class="form-check-input">
+          <label for="sports" class="form-check-label">Sports</label>
+        </div>
+      </div>
+
+      <!-- Country (Select Dropdown) -->
+      <div class="mb-3">
+        <label for="country" class="form-label">Country</label>
+        <select id="country" name="country" class="form-select">
+          <option value="">-- Select your country --</option>
+          <option value="usa">USA</option>
+          <option value="india">India</option>
+          <option value="uk">UK</option>
+          <option value="australia">Australia</option>
+        </select>
+      </div>
+
+      <!-- About (Textarea) -->
+      <div class="mb-3">
+        <label for="message" class="form-label">About Yourself</label>
+        <textarea id="message" name="message" rows="3" class="form-control" placeholder="Write something about yourself..."></textarea>
+      </div>
+
+      <!-- Date of Birth -->
+      <div class="mb-3">
+        <label for="dob" class="form-label">Date of Birth</label>
+        <input type="date" id="dob" name="dob" class="form-control">
+      </div>
+
+      <!-- File Upload -->
+      <div class="mb-3">
+        <label for="photo" class="form-label">Upload Profile Picture</label>
+        <input type="file" id="photo" name="photo" class="form-control">
+      </div>
+
+      <!-- Submit and Reset Buttons -->
+      <div class="d-flex justify-content-between">
+        <button type="reset" class="btn btn-outline-secondary">Reset</button>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ✅ Bootstrap JS (for interactive components) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

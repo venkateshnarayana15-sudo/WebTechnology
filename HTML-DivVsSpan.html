@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Div and Span Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6fa;
+      margin: 0;
+      padding: 20px;
+    }
+    /* Container for horizontal layout */
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px; /* space between cards */
+      flex-wrap: wrap; /* make responsive for small screens */
+    }
+
+    /* Profile cards */
+    .profile-card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+ 
+    .header {
+      background-color: #007bff;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .details {
+      margin-top: 15px;
+    }
+
+    /* Span used for styling inline parts */
+    .highlight {
+      background-color: #8d1c75;
+      color: #d7e424;
+      font-weight:bolder;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+    <h4>Navigation Menu</h4>
+    <ul>
+        <li><a href="\">Home</a></li>
+        <li><a href="HTML-Tables.html">Tables and Lists</a></li>
+        <li><a href="bootstrapcss.html">Dashboard using Bootstrap</a></li>
+        
+    </ul>
+  <!-- Divs used for structure -->
+   <!-- ✅ Wrap both cards inside a flex container -->
+  <div class="card-container">
+    <!-- Card 1 -->
+    <div class="profile-card">
+      <div class="header">Student Profile</div>
+
+      <div class="details">
+        <p><span class="highlight">Name:</span> Alice Johnson</p>
+        <p><span class="highlight">Class:</span> 10th Grade</p>
+        <p><span class="highlight">Roll No:</span> 101</p>
+        <p><span class="highlight">Favorite Subject:</span> Science</p>
+      </div>
+
+      <div class="note">
+        <p>Note: <span class="highlight">Alice</span> scored 90% in her final exams 🎉</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="profile-card">
+      <div class="header">Student Profile</div>
+
+      <div class="details">
+        <p><span class="highlight">Name:</span> Bob Smith</p>
+        <p><span class="highlight">Class:</span> 10th Grade</p>
+        <p><span class="highlight">Roll No:</span> 102</p>
+        <p><span class="highlight">Favorite Subject:</span> Mathematics</p>
+      </div>
+
+      <div class="note">
+        <p>Note: <span class="highlight">Bob</span> scored 88% in his final exams 🏆</p>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="profile-card">
+      <div class="header">Student Profile</div>
+
+      <div class="details">
+        <p><span class="highlight">Name:</span> Steven Smith</p>
+        <p><span class="highlight">Class:</span> 10th Grade</p>
+        <p><span class="highlight">Roll No:</span> 103</p>
+        <p><span class="highlight">Favorite Subject:</span> Physics</p>
+      </div>
+
+      <div class="note">
+        <p>Note: <span class="highlight">Steve</span> scored 98% in his final exams 🏆</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="profile-card">
+      <div class="header">Student Profile</div>
+
+      <div class="details">
+        <p><span class="highlight">Name:</span> Karen Grill</p>
+        <p><span class="highlight">Class:</span> 10th Grade</p>
+        <p><span class="highlight">Roll No:</span> 104</p>
+        <p><span class="highlight">Favorite Subject:</span> Chemistry</p>
+      </div>
+
+      <div class="note">
+        <p>Note: <span class="highlight">Steve</span> scored 98% in his final exams 🏆</p>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="profile-card">
+      <div class="header">Student Profile</div>
+
+      <div class="details">
+        <p><span class="highlight">Name:</span> Richa litter</p>
+        <p><span class="highlight">Class:</span> 10th Grade</p>
+        <p><span class="highlight">Roll No:</span> 105</p>
+        <p><span class="highlight">Favorite Subject:</span> Chemistry</p>
+      </div>
+
+      <div class="note">
+        <p>Note: <span class="highlight">Steve</span> scored 98% in his final exams 🏆</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
